@@ -1,26 +1,13 @@
-#Arhaan is fat Game 
+#list comprehenison was about combining two lists into one using just
 
-a =input("is Arhaan fat?: ")
+#this time we are trying to zip lists into a dictionary and this is called  dictionrary comprehension
 
-if a=="yes":
-    print("Correct!")
+#list comprehension was about combining two lists into one which had all items items the form of tuples
 
-else:
-    print("WhAAt NOO!")
+#below are both lists
+things = ["pencils", "eraser", "copy"]
+stocks = [12, 0, 45]
+#inventory varibiale here is a dictionary 
+inventory ={item: count for item, coint in zip(things stocks)}
+print()
 
-while True:
-
- b = input("next question! do you want to go further on arhaan and all about him!")
-
- if b=="yes":
-    print("ok next question\n\n")
-
- c=input("does arhaan love kpop demon hunters!")
-
- if c=="yes":
-    ("of course! ")
-
- else:
-    print()
-
-    break
