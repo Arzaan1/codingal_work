@@ -1,47 +1,33 @@
-habit = ("Reading", True, 7, 20.5)#For this line i used google help because i was stuck on this part of code
+import array
 
-days = (1, 0, 1, 1, 0, 1, 1)
+box1 = {"Chips", "Cookies", "Juice"}
+box2 = {"Banana", "Cookies", "Chips"}
 
-print("Habit:", habit)
-print("Weekly record:", days)
+print("Snack Box 1:", box1)
+print("Snack Box 2:", box2)
 
-total = len(days)
-print("Total days:", total)
+box1.add("Banana")
+print("Updated Box 1:", box1)
 
-print("Day 1:", days[0])
-print("Day 4:", days[3])
+common = box1.intersection(box2)
+print("Common snacks:", common)
 
-print("First three:", days[:3])
-print("Weekend:", days[-2:])
+snack_counts = array.array('i', [2, 3, 5, 4])
 
-new_days = days + (1,)
-print("Updated record:", new_days)
+snack_counts.insert(0, 1)
+snack_counts.append(6)
 
-done = new_days.count(1)
-missed = new_days.count(0)
+print("Snack counts:", snack_counts)
 
-print("Completed:", done)
-print("Missed:", missed)
+print("Number of 3s:", snack_counts.count(3))
 
-good = 0
-bad = 0
-
-for day in new_days:
-    if day == 1:
-        good = good + 1
-    else:
-        bad = bad + 1
+snack_counts.reverse()
+print("Reversed counts:", snack_counts)
 
 print("")
-
-if good > bad:
-    print("Great habit progress!")
-else:
-    print("Try to be more consistent!")
-
-print("===== HABIT SUMMARY =====")
-print("Habit name:", habit[0])
-print("Weekly record:", new_days)
-print("Completed days:", good)
-print("Missed days:", bad)
-print("=========================")
+print("===== SNACK BOX SUMMARY =====")
+print("Box 1:", box1)
+print("Box 2:", box2)
+print("Shared snacks:", common)
+print("Final counts:", snack_counts)
+print("=============================")
