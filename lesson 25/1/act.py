@@ -12,6 +12,8 @@ bas2.add("jackfruit")
 
 print(bas1,bas2)
 
+inter = bas1.intersection(bas2)
+
 print(inter)
 
 count = array.array("i", [45, 18, 7, 10])
@@ -24,8 +26,4 @@ print(count)
 count.append(88)
 print(count)
 
-print(count.count(7))
 
-count.reverse()
-
-print("Reversed array:", count)
