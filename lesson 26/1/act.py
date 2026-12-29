@@ -12,7 +12,7 @@ stocks = [12, 0, 45, 8, 12]
 #inventory varibiale here is a dictionary 
 #dictionary comprehension can be done by using the for but with a zip function, however list comprehension directly gets done with a for
 #here we are trying to combine both lists into a dictionary using the above concpets
-inventory ={item: count for item, count @!#$56  in zip(things, stocks)}
+inventory ={item: count for item, count in zip(things, stocks)}
 print("this is the items that are generally avalible in the school", inventory)
 
 #o/p-
